@@ -1,0 +1,15 @@
+csv_input: "data/raw/ventas_original.csv"
+encoding: "latin-1"
+na_values: ["???", "N/A", "#NA"]
+
+crucial_columns:
+  - fecha
+  - ciudad
+  - cantidad
+  - precio_unitario
+
+database:
+  host: "localhost"
+  name: "riwi_ventas_etl"
+  user: "postgres"
+  password: "Qwe.123*"
